@@ -2,8 +2,6 @@
 
 An accessible Chinese idiom puzzle designed for relaxed language practice and everyday cognitive activity.
 
-**Author:** Clark
-
 ## Purpose
 
 I developed this project to make traditional Chinese idiom practice more approachable, especially for older adults. The interface combines familiar language content with large, readable controls, a calm visual style, and immediate feedback so players can learn at their own pace without competitive pressure.
